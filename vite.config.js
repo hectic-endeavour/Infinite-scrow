@@ -1,3 +1,3 @@
 export default {
-  base: "/infinite-zoom/", // must match your repository name
+  base: "/infinite-scrow/", // must match your repository name
 };

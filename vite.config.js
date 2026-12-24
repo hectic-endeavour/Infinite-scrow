@@ -1,3 +1,3 @@
 export default {
-  base: "/infinite-scrow/", // must match your repository name
+  base: "/Infinite-scrow/", // must match your repository name
 };
